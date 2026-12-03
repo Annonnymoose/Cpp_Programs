@@ -1,6 +1,9 @@
 #include<bits/stdc++.h>
 using namespace std;
 
+
+// Map is used for asc sorted manner
+// unordered_map is used for desc sorted manner
 int main()
 {
     map<int, string> m1 = {
